@@ -1,479 +1,479 @@
 {
   "source": "https://www.boc.cn/sourcedb/whpj/",
-  "updated": "2026/12/15 11:25:01",
-  "fetched_at": "2026-12-15 03:29:48",
+  "updated": "2026/12/16 07:25:38",
+  "fetched_at": "2026-12-15 23:45:14",
   "currencies": {
     "aud": {
       "name": "澳大利亚元",
-      "spot_buy": "430.4",
-      "cash_buy": "430.4",
-      "spot_sell": "433.82",
-      "cash_sell": "433.82",
+      "spot_buy": "429.89",
+      "cash_buy": "429.89",
+      "spot_sell": "433.31",
+      "cash_sell": "433.31",
       "mid": "432.34"
     },
     "cad": {
       "name": "加拿大元",
-      "spot_buy": "462.73",
-      "cash_buy": "462.73",
-      "spot_sell": "466.37",
-      "cash_sell": "466.37",
+      "spot_buy": "463.21",
+      "cash_buy": "463.21",
+      "spot_sell": "466.85",
+      "cash_sell": "466.85",
       "mid": "464.51"
     },
     "chf": {
       "name": "瑞士法郎",
-      "spot_buy": "769.57",
-      "cash_buy": "769.57",
-      "spot_sell": "775.52",
-      "cash_sell": "775.52",
+      "spot_buy": "769.36",
+      "cash_buy": "769.36",
+      "spot_sell": "775.31",
+      "cash_sell": "775.31",
       "mid": "773.3"
     },
     "eur": {
       "name": "欧元",
-      "spot_buy": "717.06",
-      "cash_buy": "717.06",
-      "spot_sell": "722.31",
-      "cash_sell": "722.31",
+      "spot_buy": "718.91",
+      "cash_buy": "718.91",
+      "spot_sell": "724.18",
+      "cash_sell": "724.18",
       "mid": "719.86"
     },
     "gbp": {
       "name": "英镑",
-      "spot_buy": "857.46",
-      "cash_buy": "857.46",
-      "spot_sell": "863.83",
-      "cash_sell": "863.83",
+      "spot_buy": "857.99",
+      "cash_buy": "857.99",
+      "spot_sell": "864.36",
+      "cash_sell": "864.36",
       "mid": "861"
     },
     "hkd": {
       "name": "港币",
-      "spot_buy": "85.33",
-      "cash_buy": "85.33",
-      "spot_sell": "85.67",
-      "cash_sell": "85.67",
+      "spot_buy": "85.39",
+      "cash_buy": "85.39",
+      "spot_sell": "85.73",
+      "cash_sell": "85.73",
       "mid": "85.61"
     },
     "jpy": {
       "name": "日元",
-      "spot_buy": "4.1261",
-      "cash_buy": "4.1261",
-      "spot_sell": "4.158",
-      "cash_sell": "4.158",
+      "spot_buy": "4.1268",
+      "cash_buy": "4.1268",
+      "spot_sell": "4.1587",
+      "cash_sell": "4.1587",
       "mid": "4.1431"
     },
     "nzd": {
       "name": "新西兰元",
-      "spot_buy": "357.22",
-      "cash_buy": "357.22",
-      "spot_sell": "359.91",
-      "cash_sell": "359.91",
+      "spot_buy": "358.22",
+      "cash_buy": "358.22",
+      "spot_sell": "360.91",
+      "cash_sell": "360.91",
       "mid": "358.29"
     },
     "sgd": {
       "name": "新加坡元",
-      "spot_buy": "513.48",
-      "cash_buy": "513.48",
-      "spot_sell": "517.34",
-      "cash_sell": "517.34",
+      "spot_buy": "513.68",
+      "cash_buy": "513.68",
+      "spot_sell": "517.54",
+      "cash_sell": "517.54",
       "mid": "515.69"
     },
     "usd": {
       "name": "美元",
-      "spot_buy": "668.73",
-      "cash_buy": "668.73",
-      "spot_sell": "671.54",
-      "cash_sell": "671.54",
+      "spot_buy": "669.09",
+      "cash_buy": "669.09",
+      "spot_sell": "671.9",
+      "cash_sell": "671.9",
       "mid": "670.66"
     }
   },
   "rates": [
     {
       "currency": "阿联酋迪拉姆",
-      "spot_buy": "181.12",
-      "cash_buy": "181.12",
-      "spot_sell": "183.68",
-      "cash_sell": "183.68",
+      "spot_buy": "181.21",
+      "cash_buy": "181.21",
+      "spot_sell": "183.77",
+      "cash_sell": "183.77",
       "mid": "182.42",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "澳大利亚元",
-      "spot_buy": "430.4",
-      "cash_buy": "430.4",
-      "spot_sell": "433.82",
-      "cash_sell": "433.82",
+      "spot_buy": "429.89",
+      "cash_buy": "429.89",
+      "spot_sell": "433.31",
+      "cash_sell": "433.31",
       "mid": "432.34",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "文莱元",
       "spot_buy": "",
-      "cash_buy": "474.05",
+      "cash_buy": "474.23",
       "spot_sell": "",
-      "cash_sell": "556.49",
+      "cash_sell": "556.71",
       "mid": "515.27",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "巴西雷亚尔",
       "spot_buy": "",
-      "cash_buy": "110.32",
+      "cash_buy": "110.31",
       "spot_sell": "",
-      "cash_sell": "122.96",
+      "cash_sell": "122.95",
       "mid": "115.97",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "加拿大元",
-      "spot_buy": "462.73",
-      "cash_buy": "462.73",
-      "spot_sell": "466.37",
-      "cash_sell": "466.37",
+      "spot_buy": "463.21",
+      "cash_buy": "463.21",
+      "spot_sell": "466.85",
+      "cash_sell": "466.85",
       "mid": "464.51",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "瑞士法郎",
-      "spot_buy": "769.57",
-      "cash_buy": "769.57",
-      "spot_sell": "775.52",
-      "cash_sell": "775.52",
+      "spot_buy": "769.36",
+      "cash_buy": "769.36",
+      "spot_sell": "775.31",
+      "cash_sell": "775.31",
       "mid": "773.3",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "捷克克朗",
       "spot_buy": "",
-      "cash_buy": "26.13",
+      "cash_buy": "26.2",
       "spot_sell": "",
-      "cash_sell": "32.59",
+      "cash_sell": "32.68",
       "mid": "29.35",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "丹麦克朗",
-      "spot_buy": "95.87",
-      "cash_buy": "95.87",
-      "spot_sell": "96.64",
-      "cash_sell": "96.64",
+      "spot_buy": "96.12",
+      "cash_buy": "96.12",
+      "spot_sell": "96.9",
+      "cash_sell": "96.9",
       "mid": "96.29",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "欧元",
-      "spot_buy": "717.06",
-      "cash_buy": "717.06",
-      "spot_sell": "722.31",
-      "cash_sell": "722.31",
+      "spot_buy": "718.91",
+      "cash_buy": "718.91",
+      "spot_sell": "724.18",
+      "cash_sell": "724.18",
       "mid": "719.86",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "英镑",
-      "spot_buy": "857.46",
-      "cash_buy": "857.46",
-      "spot_sell": "863.83",
-      "cash_sell": "863.83",
+      "spot_buy": "857.99",
+      "cash_buy": "857.99",
+      "spot_sell": "864.36",
+      "cash_sell": "864.36",
       "mid": "861",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "港币",
-      "spot_buy": "85.33",
-      "cash_buy": "85.33",
-      "spot_sell": "85.67",
-      "cash_sell": "85.67",
+      "spot_buy": "85.39",
+      "cash_buy": "85.39",
+      "spot_sell": "85.73",
+      "cash_sell": "85.73",
       "mid": "85.61",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "匈牙利福林",
-      "spot_buy": "1.935",
-      "cash_buy": "1.935",
-      "spot_sell": "1.974",
-      "cash_sell": "1.974",
+      "spot_buy": "1.9401",
+      "cash_buy": "1.9401",
+      "spot_sell": "1.9793",
+      "cash_sell": "1.9793",
       "mid": "1.956",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "印尼卢比",
-      "spot_buy": "0.0359",
-      "cash_buy": "0.0359",
-      "spot_sell": "0.0367",
-      "cash_sell": "0.0367",
+      "spot_buy": "0.036",
+      "cash_buy": "0.036",
+      "spot_sell": "0.0368",
+      "cash_sell": "0.0368",
       "mid": "0.0364",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "以色列谢克尔",
       "spot_buy": "",
-      "cash_buy": "180.38",
+      "cash_buy": "177.67",
       "spot_sell": "",
-      "cash_sell": "220.46",
+      "cash_sell": "217.15",
       "mid": "200.53",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "印度卢比",
       "spot_buy": "",
-      "cash_buy": "6.889",
+      "cash_buy": "6.9058",
       "spot_sell": "",
-      "cash_sell": "7.6811",
+      "cash_sell": "7.6998",
       "mid": "7.2647",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "日元",
-      "spot_buy": "4.1261",
-      "cash_buy": "4.1261",
-      "spot_sell": "4.158",
-      "cash_sell": "4.158",
+      "spot_buy": "4.1268",
+      "cash_buy": "4.1268",
+      "spot_sell": "4.1587",
+      "cash_sell": "4.1587",
       "mid": "4.1431",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "柬埔寨瑞尔",
       "spot_buy": "",
-      "cash_buy": "0.1461",
+      "cash_buy": "0.1462",
       "spot_sell": "",
-      "cash_sell": "0.1826",
+      "cash_sell": "0.1827",
       "mid": "0.1645",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "韩国元",
-      "spot_buy": "0.4975",
-      "cash_buy": "0.4975",
-      "spot_sell": "0.508",
-      "cash_sell": "0.508",
+      "spot_buy": "0.4962",
+      "cash_buy": "0.4962",
+      "spot_sell": "0.5066",
+      "cash_sell": "0.5066",
       "mid": "0.5051",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "科威特第纳尔",
       "spot_buy": "",
-      "cash_buy": "1928.67",
+      "cash_buy": "1897.54",
       "spot_sell": "",
-      "cash_sell": "2405.43",
+      "cash_sell": "2366.6",
       "mid": "2163.04",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "哈萨克斯坦坚戈",
-      "spot_buy": "1.39",
-      "cash_buy": "1.39",
-      "spot_sell": "1.45",
-      "cash_sell": "1.45",
+      "spot_buy": "1.41",
+      "cash_buy": "1.41",
+      "spot_sell": "1.47",
+      "cash_sell": "1.47",
       "mid": "1.42",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "蒙古图格里克",
       "spot_buy": "0.1721",
       "cash_buy": "0.1721",
-      "spot_sell": "0.198",
-      "cash_sell": "0.198",
+      "spot_sell": "0.1981",
+      "cash_sell": "0.1981",
       "mid": "0.1852",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "澳门元",
-      "spot_buy": "82.84",
-      "cash_buy": "82.84",
-      "spot_sell": "83.22",
-      "cash_sell": "83.22",
+      "spot_buy": "82.89",
+      "cash_buy": "82.89",
+      "spot_sell": "83.27",
+      "cash_sell": "83.27",
       "mid": "83.06",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "毛里求斯卢比",
-      "spot_buy": "11.96",
+      "spot_buy": "11.91",
       "cash_buy": "",
-      "spot_sell": "14.92",
+      "spot_sell": "14.85",
       "cash_sell": "",
       "mid": "13.43",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "墨西哥比索",
-      "spot_buy": "33.47",
-      "cash_buy": "33.47",
-      "spot_sell": "34.15",
-      "cash_sell": "34.15",
+      "spot_buy": "33.34",
+      "cash_buy": "33.34",
+      "spot_sell": "34.02",
+      "cash_sell": "34.02",
       "mid": "33.83",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "林吉特",
-      "spot_buy": "159.76",
+      "spot_buy": "159.79",
       "cash_buy": "",
-      "spot_sell": "161.2",
+      "spot_sell": "161.23",
       "cash_sell": "",
       "mid": "160.42",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "挪威克朗",
-      "spot_buy": "66.28",
-      "cash_buy": "66.28",
-      "spot_sell": "66.82",
-      "cash_sell": "66.82",
+      "spot_buy": "66.13",
+      "cash_buy": "66.13",
+      "spot_sell": "66.67",
+      "cash_sell": "66.67",
       "mid": "66.6",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "尼泊尔卢比",
       "spot_buy": "",
-      "cash_buy": "3.7028",
+      "cash_buy": "3.7082",
       "spot_sell": "",
-      "cash_sell": "5.2637",
+      "cash_sell": "5.2715",
       "mid": "4.5363",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "新西兰元",
-      "spot_buy": "357.22",
-      "cash_buy": "357.22",
-      "spot_sell": "359.91",
-      "cash_sell": "359.91",
+      "spot_buy": "358.22",
+      "cash_buy": "358.22",
+      "spot_sell": "360.91",
+      "cash_sell": "360.91",
       "mid": "358.29",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "菲律宾比索",
-      "spot_buy": "10.34",
-      "cash_buy": "10.34",
-      "spot_sell": "10.54",
-      "cash_sell": "10.54",
+      "spot_buy": "10.39",
+      "cash_buy": "10.39",
+      "spot_sell": "10.59",
+      "cash_sell": "10.59",
       "mid": "10.43",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "巴基斯坦卢比",
       "spot_buy": "",
-      "cash_buy": "1.9857",
+      "cash_buy": "1.9881",
       "spot_sell": "",
-      "cash_sell": "2.8575",
+      "cash_sell": "2.8609",
       "mid": "2.4209",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "波兰兹罗提",
-      "spot_buy": "159.57",
+      "spot_buy": "160.12",
       "cash_buy": "",
-      "spot_sell": "162.79",
+      "spot_sell": "163.36",
       "cash_sell": "",
       "mid": "161.26",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "卡塔尔里亚尔",
-      "spot_buy": "163.53",
-      "cash_buy": "163.53",
-      "spot_sell": "203.95",
-      "cash_sell": "203.95",
+      "spot_buy": "163.72",
+      "cash_buy": "163.72",
+      "spot_sell": "204.2",
+      "cash_sell": "204.2",
       "mid": "183.69",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "罗马尼亚列伊",
-      "spot_buy": "133.18",
+      "spot_buy": "133.57",
       "cash_buy": "",
-      "spot_sell": "135.88",
+      "spot_sell": "136.27",
       "cash_sell": "",
       "mid": "134.5",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "塞尔维亚第纳尔",
-      "spot_buy": "6.0483",
+      "spot_buy": "6.0627",
       "cash_buy": "",
-      "spot_sell": "6.1705",
+      "spot_sell": "6.1851",
       "cash_sell": "",
       "mid": "6.1043",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "卢布",
-      "spot_buy": "7.66",
-      "cash_buy": "7.66",
-      "spot_sell": "8.05",
-      "cash_sell": "8.05",
+      "spot_buy": "7.68",
+      "cash_buy": "7.68",
+      "spot_sell": "8.08",
+      "cash_sell": "8.08",
       "mid": "8.04",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "沙特里亚尔",
-      "spot_buy": "177.2",
-      "cash_buy": "177.2",
-      "spot_sell": "179.7",
-      "cash_sell": "179.7",
+      "spot_buy": "177.35",
+      "cash_buy": "177.35",
+      "spot_sell": "179.85",
+      "cash_sell": "179.85",
       "mid": "178.49",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "瑞典克朗",
-      "spot_buy": "63.32",
-      "cash_buy": "63.32",
-      "spot_sell": "63.82",
-      "cash_sell": "63.82",
+      "spot_buy": "63.37",
+      "cash_buy": "63.37",
+      "spot_sell": "63.87",
+      "cash_sell": "63.87",
       "mid": "63.58",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "新加坡元",
-      "spot_buy": "513.48",
-      "cash_buy": "513.48",
-      "spot_sell": "517.34",
-      "cash_sell": "517.34",
+      "spot_buy": "513.68",
+      "cash_buy": "513.68",
+      "spot_sell": "517.54",
+      "cash_sell": "517.54",
       "mid": "515.69",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "泰国铢",
-      "spot_buy": "19.65",
-      "cash_buy": "19.65",
-      "spot_sell": "19.81",
-      "cash_sell": "19.81",
+      "spot_buy": "19.66",
+      "cash_buy": "19.66",
+      "spot_sell": "19.82",
+      "cash_sell": "19.82",
       "mid": "19.66",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "土耳其里拉",
@@ -482,58 +482,58 @@
       "spot_sell": "13.98",
       "cash_sell": "13.98",
       "mid": "13.08",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "新台币",
       "spot_buy": "",
-      "cash_buy": "19.4",
+      "cash_buy": "19.41",
       "spot_sell": "",
-      "cash_sell": "21.26",
+      "cash_sell": "21.27",
       "mid": "20.25",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "美元",
-      "spot_buy": "668.73",
-      "cash_buy": "668.73",
-      "spot_sell": "671.54",
-      "cash_sell": "671.54",
+      "spot_buy": "669.09",
+      "cash_buy": "669.09",
+      "spot_sell": "671.9",
+      "cash_sell": "671.9",
       "mid": "670.66",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "越南盾",
       "spot_buy": "",
-      "cash_buy": "0.0245",
+      "cash_buy": "0.0244",
       "spot_sell": "",
-      "cash_sell": "0.0271",
+      "cash_sell": "0.027",
       "mid": "0.0257",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "南非兰特",
-      "spot_buy": "37.83",
-      "cash_buy": "37.83",
-      "spot_sell": "38.26",
-      "cash_sell": "38.26",
+      "spot_buy": "37.82",
+      "cash_buy": "37.82",
+      "spot_sell": "38.25",
+      "cash_sell": "38.25",
       "mid": "38.04",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     },
     {
       "currency": "赞比亚克瓦查",
-      "spot_buy": "27.51",
+      "spot_buy": "27.43",
       "cash_buy": "",
-      "spot_sell": "34.31",
+      "spot_sell": "34.21",
       "cash_sell": "",
       "mid": "30.9",
-      "publish_date": "2026/12/15",
-      "publish_time": "11:25:01"
+      "publish_date": "2026/12/16",
+      "publish_time": "07:25:38"
     }
   ]
 }
